@@ -1,0 +1,39 @@
+{
+  "weights_sha256": "723f00cc4bfa8d14834ff57b0fb60f5b9365a66d07e82cd8db40af0be8df4975",
+  "parameters": 25474,
+  "split_match": true,
+  "validation": {
+    "count": 721,
+    "correct": 708,
+    "loss": 0.06508339196443558,
+    "accuracy": 0.9819694868238558,
+    "macro_f1": 0.9818677757895247,
+    "confusion": [
+      [
+        381,
+        5
+      ],
+      [
+        8,
+        327
+      ]
+    ]
+  },
+  "official_test": {
+    "count": 1320,
+    "correct": 1280,
+    "loss": 0.09999160468578339,
+    "accuracy": 0.9696969696969697,
+    "macro_f1": 0.9696568465188127,
+    "confusion": [
+      [
+        664,
+        17
+      ],
+      [
+        23,
+        616
+      ]
+    ]
+  }
+}
